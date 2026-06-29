@@ -2,6 +2,8 @@
 
 A minimal but complete dapp on the **Pharos Atlantic testnet**: a per-user, time-locked native-token (PHRS) vault, plus a TypeScript script that reads from it, writes to it, and (for the bonus) triggers an intentional revert and decodes the on-chain reason into a human-readable message.
 
+> 🌏 **中文文档**：全部文档均有中文版，见 [docs-zh/](docs-zh/)（[README](docs-zh/README.md) · [setup-notes](docs-zh/setup-notes.md) · [migration-guide](docs-zh/migration-guide.md) · [dx-feedback](docs-zh/dx-feedback.md) · [ai-usage](docs-zh/ai-usage.md)）。
+
 > **Live on Pharos Atlantic testnet (chainId 688689)**
 > - **Contract `TimeLockVault`:** [`0x636bF678DBBE99B2F934d5B250cc79587132c13b`](https://atlantic.pharosscan.xyz/address/0x636bF678DBBE99B2F934d5B250cc79587132c13b)
 > - **Deploy tx:** [`0xfbe14b8c363187aad9321b4557a838eba81ee9f36d3650a23447c8474359e882`](https://atlantic.pharosscan.xyz/tx/0xfbe14b8c363187aad9321b4557a838eba81ee9f36d3650a23447c8474359e882) (block 25239193)
@@ -22,6 +24,7 @@ A minimal but complete dapp on the **Pharos Atlantic testnet**: a per-user, time
 | [migration-guide.md](migration-guide.md) | Arbitrum → Pharos guide (≤800 words) |
 | [dx-feedback.md](dx-feedback.md) | Top developer-experience pain points (the single source of truth for friction, severity-tagged + fixes) |
 | [ai-usage.md](ai-usage.md) | How AI was used on this task |
+| [docs-zh/](docs-zh/) | 中文版全部文档 (Chinese versions of all docs) |
 
 ---
 
